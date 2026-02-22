@@ -1,0 +1,14 @@
+{
+  "name": "weather-app",
+  "version": "1.0.0",
+  "description": "A weather app built with vanilla HTML, CSS, and JavaScript",
+  "type": "module",
+  "scripts": {
+    "dev": "http-server -p 3000 -o",
+    "build": "echo 'No build step required for vanilla JS'",
+    "start": "http-server -p 3000"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
